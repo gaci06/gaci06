@@ -121,5 +121,5 @@ Recreación web del concurso de televisión de los 90, hecha con **Vite + React*
 ¿Tienes una oferta o un proyecto en el que encaje? Escríbeme.
 
 - 📧 [gacif068@gmail.com](mailto:gacif068@gmail.com)
-- 💼 [LinkedIn]((https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/))
-- 🌐 [gonzalogacimartin.dev]
+- 💼 [LinkedIn](https://www.linkedin.com/in/gonzalo-gacimartin-394b0618b/)
+- 🌐 [gonzalogacimartin.dev](https://gonzalogacimartin.dev)
